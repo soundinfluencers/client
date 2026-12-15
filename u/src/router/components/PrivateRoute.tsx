@@ -30,10 +30,5 @@ export const PrivateRoute = ({ children }: Props) => {
     return <Navigate to="/influencer" replace />;
   }
 
-  if (isClientRoute) {
-    const isDashboard = location.pathname === "/client" || location.pathname === "/client/";
-    return <div className={isDashboard ? "client-dashboard" : "client-page"}>{children}</div>;
-  }
-
   return <>{children}</>;
 };
