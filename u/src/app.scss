@@ -1,3 +1,22 @@
 body {
   min-width: 375px;
 }
+
+body:has(.client-dashboard, .client-page) {
+  background-color: #0f1b33;
+
+  &::before,
+  &::after {
+    content: none;
+  }
+
+  .tab-bar {
+    background-color: #fbfaf9;
+  }
+}
+
+// Keep the existing dark form labels readable without changing content widths.
+.client-page {
+  display: flow-root;
+  background: linear-gradient(#fbfaf9, #fbfaf9) center / min(1244px, 100% - 12px) 100% no-repeat;
+}

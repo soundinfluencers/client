@@ -26,6 +26,7 @@
 }
 
 .tableList {
+  background: #fbfaf9;
   display: table;
   width: 100%;
   max-width: 1224px;
@@ -98,7 +99,7 @@
   flex-direction: column;
   justify-content: space-between;
   border: 1px solid rgba(185, 208, 255, 1);
-  background: rgba(185, 208, 255, 0.15);
+  background: #f1f4fa;
   color: #1d2433;
   font-size: 16px;
   cursor: pointer;
